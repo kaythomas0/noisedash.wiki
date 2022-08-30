@@ -7,3 +7,5 @@
 </p>
 
 ![Noisedash Dark Mode Screenshot](https://github.com/KevinThomas0/noisedash/raw/main/.github/noisedash-screenshot-3.jpg)
+
+![Noisedash Dark Mode Sample Section Screenshot](https://github.com/KevinThomas0/noisedash/raw/dev/.github/noisedash-screenshot-4.png)
