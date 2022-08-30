@@ -3,7 +3,7 @@
 ![Noisedash Screenshot 2](https://github.com/KevinThomas0/noisedash/raw/main/.github/noisedash-screenshot-2.jpg)
 
 <p align="center">
- <img width="450px" src="https://github.com/KevinThomas0/noisedash/raw/main/.github/noisedash-screenshot-mobile-1.png" align="center" alt="Taskcafe logo" />
+ <img width="450px" src="https://github.com/KevinThomas0/noisedash/raw/main/.github/noisedash-screenshot-mobile-1.png" align="center" alt="Noisedash Mobile Screenshot" />
 </p>
 
 ![Noisedash Dark Mode Screenshot](https://github.com/KevinThomas0/noisedash/raw/main/.github/noisedash-screenshot-3.jpg)
